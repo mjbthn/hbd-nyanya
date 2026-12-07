@@ -1,12 +1,127 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=./Ites/index.html">
-  <title>Happy Birthday Ites</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>nyanya's Special Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a href="./Ites/index.html">Open the birthday page</a>
+
+<div class="floating-hearts" aria-hidden="true">
+  <span>&#10084;</span><span>&#10084;</span><span>&#10084;</span><span>&#10084;</span><span>&#10084;</span><span>&#10084;</span>
+</div>
+
+<div class="intro-screen" id="introScreen">
+  <div class="intro-content">
+    <div class="intro-gif-frame" id="introGifFrame">
+      <img class="intro-gif-img" src="cSdihQr4wHT.gif" alt="">
+    </div>
+    <p class="intro-flourish" aria-hidden="true">&#10084;</p>
+    <p class="intro-text">hi po click me :> </p>
+    <button class="intro-button" id="introButton">open &#10148;</button>
+  </div>
+</div>
+
+<div class="loading-screen" id="loadingScreen">
+  <span class="loading-heart">&#10084;</span>
+  <p class="loading-text">loading</p>
+</div>
+
+<main id="mainContent" class="pre-reveal" tabindex="-1" inert>
+  <header class="hero">
+    <p class="flourish" aria-hidden="true">&#10084;</p>
+    <p class="eyebrow">To my teacher, lablab on her special day</p>
+    <h1 class="hero-title">Happy Birthday <span class="editable-name" id="herName" contenteditable="true" spellcheck="false">Ites</span></h1>
+    <p class="hero-sub" contenteditable="true">a few of my favorite moments of you, mostly stolen but beautiful</p>
+  </header>
+
+  <section class="showcase">
+    <div class="showcase-text" id="showcaseText" aria-live="polite">
+      <p class="showcase-count"><span id="showcaseIndex">01</span> <span class="showcase-count-line"></span> <span id="showcaseTotal">01</span></p>
+      <h2 class="showcase-title" id="showcaseTitle"></h2>
+      <p class="showcase-desc" id="showcaseDesc"></p>
+    </div>
+
+    <div class="gallery-wrap">
+      <div class="gallery" id="gallery">
+        <div class="gallery-track" id="galleryTrack"></div>
+      </div>
+      <button class="gallery-arrow gallery-prev" id="galleryPrev" aria-label="Previous memory">&#10094;</button>
+      <button class="gallery-arrow gallery-next" id="galleryNext" aria-label="Next memory">&#10095;</button>
+      <div class="gallery-dots" id="galleryDots"></div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"><span class="line"></span><span class="dot"></span><span class="line"></span></div>
+
+  <section class="letter-section">
+    <p class="letter-caption">there's a birthday letter waiting</p>
+
+    <div class="envelope-wrap">
+      <button class="envelope" id="envelope" aria-label="Open the letter" aria-expanded="false">
+        <span class="envelope-back"></span>
+        <span class="envelope-flap" id="flap"></span>
+        <span class="wax-seal" id="seal">&#10048;</span>
+      </button>
+    </div>
+
+    <p class="tap-hint" id="tapHint">tap the seal to open</p>
+  </section>
+</main>
+
+<div class="backdrop" id="backdrop"></div>
+
+<article class="letter-paper" id="letterPaper" role="dialog" aria-label="Letter" inert>
+  <button class="close-letter" id="closeLetter">fold it back up &#10005;</button>
+  <div class="letter-content" id="letterText">
+    To the woman I’m courting at sa Ma’am ko<br>
+    Happy Birthday!<br><br>
+    Woii I don’t know how to start this website letter nor kung tama ba ang grammar ko, I’m not usually good at composing grammar messages but I want to make it a special creation of mine for you. Even in a simple way like this ay you deserve to be greeted and celebrate<br><br>
+    I know you love physical gifts but I want to create this in IT style and soonest po yan when we meet<br><br>
+    It’s your special day today, another chapter on your life thus iyo po ang araw na ito. I’m wishing you more birthdays to come no more blues, a blooming life full of everything you deserved to feel in every way, not just for you but includes your family as well.<br><br>
+    I know sometimes it gets tricky or you feel many things, but I hope you’re days feel lighter and be kind and gentle to yourself, at you’re always trying and I can feel and see yan kahit hindi mo iexpress sa akin or tell me but look how far you’ve come, continue your gigil to push and to keep going at naniniwala ako na kaya mo, natin<br><br>
+    And I just want to say thank you for existing, sa buhay mo, at sa walang sawang support, courage, love and also for being here with me, for us and everything.<br><br>
+    I’m blessed and grateful that a person like you po, a unique, gentle, beautiful woman exist and as long that I exist, you’re always be<br><br>
+    <strong>Seen<br><br>
+    Care<br><br>
+    Understood<br><br>
+    Support<br><br>
+    Cherished<br><br>
+    Appreciated<br><br>
+    Proud of<br><br>
+    Listen<br><br>
+    Stays<br><br>
+    And loved always</strong><br><br>
+    By me<br><br>
+    I love you, at ikaw lang. Enjoy your special and wonderful birthday! &#x1F90D;<br><br>
+    -mj
+  </div>
+</article>
+
+<audio id="bgMusic" loop preload="none"></audio>
+
+<div class="music-player" id="musicPlayer" inert>
+  <div class="music-player-art">
+    <span class="music-player-art-icon">&#9835;</span>
+  </div>
+  <div class="music-player-info">
+    <p class="music-player-title" id="musicTitle">Libu-Libong Buwan</p>
+    <p class="music-player-artist" id="musicArtist">Kyle Raphael</p>
+    <div class="music-player-progress">
+      <span class="music-player-time" id="musicTimeCurrent">0:00</span>
+      <input class="music-player-bar" id="musicBar" type="range" min="0" max="0" step="any" value="0" aria-label="Seek music" disabled>
+      <span class="music-player-time" id="musicTimeTotal">0:00</span>
+    </div>
+  </div>
+  <button class="music-player-toggle" id="musicToggle" aria-label="Play music" aria-pressed="false">
+    <span class="music-player-toggle-icon" id="musicIcon"></span>
+  </button>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
